@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Testovanie 9 – PWA</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <h1>Testovanie 9 – PoC</h1>
+        <small id="syncStatus">Fronta: 0</small>
+      </div>
+      <button id="btnFlush" type="button">Odoslať frontu</button>
+    </header>
+
+    <section id="setupCard" class="card">
+      <label>
+        Apps Script Web App URL
+        <input id="webhookUrl" type="url" placeholder="https://script.google.com/macros/s/.../exec" />
+      </label>
+      <label>
+        Meno / profil žiaka
+        <input id="studentName" type="text" value="Syn" />
+      </label>
+      <div class="row">
+        <select id="testSelect"></select>
+        <button id="btnStart" type="button">Spustiť test</button>
+      </div>
+    </section>
+
+    <section id="quizCard" class="card hidden">
+      <div class="meta">
+        <span id="qProgress"></span>
+        <span id="qTimer">0.0 s</span>
+      </div>
+      <p id="qContext" class="context"></p>
+      <h2 id="qText"></h2>
+      <img id="qImage" class="q-image hidden" alt="Zadanie" />
+      <div id="qInputArea"></div>
+      <div class="actions">
+        <button id="btnSubmitAnswer" type="button">Vyhodnotiť a uložiť</button>
+        <button id="btnNext" type="button" class="hidden">Ďalšia otázka</button>
+      </div>
+      <div id="feedback" class="feedback hidden"></div>
+    </section>
+
+    <section id="summaryCard" class="card hidden">
+      <h2>Výsledok testu</h2>
+      <p id="summaryText"></p>
+      <button id="btnBack" type="button">Späť na výber testu</button>
+    </section>
+  </main>
+
+  <script src="tests.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
