@@ -1,0 +1,357 @@
+{
+  "id": "T9-2025-SJL-A",
+  "year": 2025,
+  "subject": "SJL",
+  "variant": "A",
+  "code": "1005",
+  "title": "Slovenský jazyk – Testovanie 9 2025 (Forma A)",
+  "passages": {
+    "u1": {
+      "title": "Ukážka 1 – Zaujímavé míľniky Európy",
+      "text": "1838: Matematička Ada Lovelace (1815–1852) vo svojom článku pre britský vedecký časopis opisuje fungovanie prvého analytického stroja aj možnosti jeho využitia pomocou kódov v budúcnosti. Je považovaná za prvú programátorku na svete.\n1901: Rakúsky lekár Karl Landsteiner (1868–1943) objavuje základné krvné skupiny.\n1905: „Zázračný rok“ nemeckého vedca Alberta Einsteina (1879–1955) – séria prác z rôznych vedných disciplín (svetlo, hmota, čas, priestor), rovnica E = mc². O jedenásť rokov neskôr publikoval všeobecnú teóriu relativity.\n1913: Odhaľujú sochu Malej morskej víly, predstavujúcu ikonický prvok Kodane (predlohou je rozprávka dánskeho autora Hansa Christiana Andersena, 1805–1875).\n1928: Škótsky lekár a bakteriológ Alexander Fleming (1881–1955) náhodou objavuje antibiotikum penicilín.\n1946: Vo francúzskom prímorskom letovisku sa prvýkrát koná filmový festival v Cannes (21 štátov).\n1974: Maďarský architekt Ernő Rubik (1944) konštruuje Rubikovu kocku.\n1989: Britský inžinier Tim Berners-Lee (1955) vynachádza World Wide Web (WWW). Prvé webové sídlo je spustené 6. augusta 1991.\n2011: Slovenský vedec profesor Pavel Alexy (1961) podáva prvý patent na špeciálny rozložiteľný bioplast.\n2018: Španiel Rafael Nadal (1986) opätovne vyhráva French Open.\n2019: Euro oslavuje 20 rokov. Využíva ho viac ako 340 miliónov občanov v 19 krajinách EÚ a je druhou najdôležitejšou menou na svete."
+    },
+    "u2": {
+      "title": "Ukážka 2 – Dračí dub z Lozorna",
+      "text": "Ukrytý v lese na malom vŕšku Kopanička po stáročia chránil obyvateľov. Dohliadal aj na vytvorenie ohromnej zvernice (od Stupavy po Lozorno, okres Malacky) a na vybudovanie úzkokoľajnej parnej lesnej železnice, ktorú však už dávno prežil. Dnes je jeho koruna domovom množstva vtákov, veveričiek a hmyzu. V blízkom Suchom potoku sa zas po dlhých rokoch objavili bobry.\nZ diaľky pripomína sediaceho draka. Obvod kmeňa je úctyhodných 677 cm. Má okolo 700 rokov a výšku asi 18 metrov.\nDračí dub bol nominovaný do ankety Strom roka, ktorú pod záštitou speváka a hudobníka Petra Lipu organizuje Nadácia Ekopolis. Získal najviac hlasov a zaradil sa do finále ankety Európsky strom roka (16 zapojených krajín, 12 stromov vo finále), kde získal 2. miesto. Ocenenie si osobne v Bruseli prevzal fotograf Tibor Végh."
+    },
+    "u3": {
+      "title": "Ukážka 3 – Douglas Adams: Reštaurácia na konci vesmíru",
+      "text": "Krátko predtým sa Arthur Dent vybral zohnať si šálku teplého čaju. Na túto výpravu sa už vopred nepozeral s veľkým optimizmom, lebo vedel, že jediným zdrojom teplých nápojov na celej kozmickej lodi je zaostalý kus zariadenia – stravomatický syntetizátor nápojov. Zakaždým mu vydal plastový pohár plný tekutiny, ktorá sa takmer – no nie úplne – vôbec nepodobala na čaj.\n„Čaj!“ prikázal. „Ochutnajte a podeľte sa,“ povedal stroj firemný slogan a vydal ďalší pohár. Arthur zahodil šiesty pohár hnedej tekutiny. „Počúvaj, stroj, prečo mi stále podstrkuješ túto nepitnú brečku?“\nPosadil sa a začal oduševnene rozprávať stravomatu o Indii, Číne, Cejlóne, o lístkoch sušiacich sa na slnku, strieborných kanviciach a o tom, ako sa mlieko nalieva skôr než čaj, aby sa nezavarilo.\n„Takže o to tu ide?“ spýtal sa ho stravomat, keď skončil s výkladom. „Chcete chuť suchých listov vylúhovaných vo vrelej vode?“ „Ehm... áno. S mliekom.“ „Vyžmýkaným z kravy?“ „Nuž, dá sa to povedať asi aj takto...“"
+    },
+    "napoleon": {
+      "title": "Text k úlohám 22 a 23",
+      "text": "Epická akčná dráma približuje vzostup a pád francúzskeho cisára. Jeden z najuznávanejších režisérov sveta Ridley Scott (Gladiátor, Marťan) vo filme zachytáva neúnavnú cestu Napoleona k moci, sleduje náruživý a dynamický vzťah s jeho životnou láskou Jozefínou a mapuje jeho systematické vizionárske vojenské a politické taktiky, ktoré znamenali jeho vzostup i pád, na pozadí typických Scottových záberov úchvatných veľkovýpravných bojových scén."
+    },
+    "kipling": {
+      "title": "Rudyard Kipling – Keď...",
+      "text": "keď medzi davom zachováš si hrdosť,\nkeď prostý si, aj keď ťa stretne kráľ,\nkeď skúškou priateľstva je tvoja tvrdosť,\nsi svoj, aj keď si srdce na dlaň dal,\nkeď z posledných síl dobehnúť vieš k méte\na čas len v pätách dobieha ti už,\npotom ti patrí svet a všetko v svete,\na, navyše, je, syn môj, z teba muž!"
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "passageId": "u1",
+      "text": "01. Ktoré tvrdenie vyplýva z ukážky?",
+      "options": [
+        { "key": "A", "label": "Penicilín bol objavený A. Flemingom po dlhodobom skúmaní baktérií." },
+        { "key": "B", "label": "Na filmovom festivale v Cannes zažila Rubikova kocka svetový úspech." },
+        { "key": "C", "label": "Socha Malej morskej víly je inšpirovaná životom H. Ch. Andersena." },
+        { "key": "D", "label": "Prvé vedecké články o programovaní boli publikované už v 19. storočí." }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "passageId": "u1",
+      "text": "02. Ktorá osobnosť podľa ukážky zažila počas svojho života uvedený míľnik?",
+      "options": [
+        { "key": "A", "label": "Karl Landsteiner – objavenie Rubikovej kocky" },
+        { "key": "B", "label": "Rafael Nadal – zavedenie spoločnej európskej meny" },
+        { "key": "C", "label": "Hans Christian Andersen – uverejnenie teórie relativity" },
+        { "key": "D", "label": "Alexander Fleming – patentovanie rozložiteľného bioplastu" }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "passageId": "u1",
+      "text": "03. Z ukážky vyplýva, že v roku:",
+      "options": [
+        { "key": "A", "label": "2018 športovec R. Nadal prvýkrát triumfuje na turnaji French Open." },
+        { "key": "B", "label": "2019 je euro, mena 340 miliónov Európanov, najdôležitejšou na svete." },
+        { "key": "C", "label": "1989 je spustené webové sídlo WWW, ktoré vynašiel britský vedec." },
+        { "key": "D", "label": "1905 napísal A. Einstein viacero významných prác nielen o matematike." }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "passageId": "u1",
+      "text": "04. V ktorej možnosti sú správne nahradené podčiarknuté slová: „...opisuje nielen fungovanie prvého analytického stroja, ale aj možnosti jeho využitia pomocou kódov v budúcnosti...“?",
+      "options": [
+        { "key": "A", "label": "prevádzku – výroby" },
+        { "key": "B", "label": "prácu – produkcie" },
+        { "key": "C", "label": "chod – uplatnenia" },
+        { "key": "D", "label": "cyklus – úžitku" }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "passageId": "u1",
+      "text": "05. Ktoré sloveso z ukážky má nesprávne uvedený neurčitok?",
+      "options": [
+        { "key": "A", "label": "oslavuje → osláviť" },
+        { "key": "B", "label": "stáva sa → stávať sa" },
+        { "key": "C", "label": "koná sa → konať sa" },
+        { "key": "D", "label": "opisuje → opisovať" }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "passageId": "u1",
+      "text": "06. Vypíš z ukážky prídavné meno cudzieho pôvodu, ktoré má podobný význam ako slová typický, symbolický, obrazný.",
+      "accepted": ["ikonický"]
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "passageId": "u1",
+      "text": "07. Napíš číslovku z nasledujúcej vety slovom pravopisne správne: „Filmy na ňom predstavuje 21 štátov.“",
+      "accepted": ["dvadsať jeden", "dvadsaťjeden"]
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "passageId": "u2",
+      "text": "08. Ktoré tvrdenie je na základe ukážky pravdivé?",
+      "options": [
+        { "key": "A", "label": "V Suchom potoku môžu turisti vidieť už mnoho rokov bobry." },
+        { "key": "B", "label": "Parná lesná železnica pri Lozorne už neexistuje." },
+        { "key": "C", "label": "Pri Malackách sa nachádza najväčšia zvernica na Slovensku." },
+        { "key": "D", "label": "Obyvatelia Lozorna sú pôvodom samí cudzinci." }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "passageId": "u2",
+      "text": "09. Ktorý presný údaj o Dračom dube je uvedený v ukážke?",
+      "options": [
+        { "key": "A", "label": "O obvode jeho kmeňa." },
+        { "key": "B", "label": "O jeho veľkosti." },
+        { "key": "C", "label": "O počte hlasov v ankete." },
+        { "key": "D", "label": "O jeho veku." }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "passageId": "u2",
+      "text": "10. V ktorej možnosti je podľa ukážky správne tvrdenie o ankete Strom roka?",
+      "options": [
+        { "key": "A", "label": "Organizuje ju Peter Lipa." },
+        { "key": "B", "label": "Vo finále súťažilo 16 stromov." },
+        { "key": "C", "label": "Vyhodnocovali ju v Bruseli." },
+        { "key": "D", "label": "Usporadúva ju Nadácia Ekopolis." }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "passageId": "u2",
+      "text": "11. V ktorej možnosti sú slovné spojenia napísané správne?",
+      "options": [
+        { "key": "A", "label": "európske štáty, bobrý chvostík" },
+        { "key": "B", "label": "Európska Únia, Bruselské ocenenie" },
+        { "key": "C", "label": "chorvátski prisťahovalci, hmyzích domovov" },
+        { "key": "D", "label": "Bobor Vodný, lozorniansky les" }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "passageId": "u2",
+      "text": "12. Ktorá z otázok do interview s fotografom Tiborom Véghom je napísaná správne?",
+      "options": [
+        { "key": "A", "label": "Pán Végh, boli by ste taký dobrý a porozprávali nám o svojej najmilšej fotografii?" },
+        { "key": "B", "label": "Vysvetlil by ste, prosím, našim čitateľom, ako ste kedysi vyvolával fotografie?" },
+        { "key": "C", "label": "Pán Végh kedy ste začal fotografovať a kto bol vašou inšpiráciou či podnetom?" },
+        { "key": "D", "label": "Na záver by ste boli takí láskaví a opísali nám pocity z výhry Dračieho duba?" }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "passageId": "u2",
+      "text": "13. Vypíš z posledného odseku ukážky nesklonné všeobecné podstatné meno.",
+      "accepted": ["finále"]
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "passageId": "u2",
+      "text": "14. Na počesť Dračieho duba sa konala literárna súťaž v písaní bájí. Napíš meno súťažiacej, ktorá vystihla znaky tohto žánru (Olívia: piesok sa lial, škriatkovia, kráľ / Adela: príbeh o zakliatom Jankovi, čo sa premenil v dub / Elena: všemocný boh Perún bleskom udrel do draka).",
+      "accepted": ["elena"]
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "passageId": "u3",
+      "text": "15. Podľa ukážky stravomat:",
+      "options": [
+        { "key": "A", "label": "vždy prispôsobí nápoj potrebám klienta." },
+        { "key": "B", "label": "nepatrí medzi najmodernejšiu výbavu lode." },
+        { "key": "C", "label": "poskytuje teplý pokrm všetkým na lodi." },
+        { "key": "D", "label": "nalieva nápoje automaticky do porcelánu." }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "passageId": "u3",
+      "text": "16. V ktorej možnosti je nesprávne tvrdenie o Arthurovi?",
+      "options": [
+        { "key": "A", "label": "Túžil po čaji, ktorý je dostupný na Zemi." },
+        { "key": "B", "label": "Bol nadšený, keď rozprával o niečom, čo mal rád." },
+        { "key": "C", "label": "Poznal proces prípravy kvalitného čaju." },
+        { "key": "D", "label": "Vyjednávanie so stravomatom celkom vzdal." }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "type": "mcq",
+      "passageId": "u3",
+      "text": "17. Keď Arthur vykladal stravomatu o čaji, znamená to, že:",
+      "options": [
+        { "key": "A", "label": "rozprával príbeh, ktorý sa už niekedy stal." },
+        { "key": "B", "label": "vysvetľoval isté postupy, objasňoval fakty." },
+        { "key": "C", "label": "vymenoval znaky a vlastnosti osôb a vecí." },
+        { "key": "D", "label": "dbal na gestikuláciu a kontakt s adresátom." }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "passageId": "u3",
+      "text": "18. Na základe ktorej časti vety z ukážky sa dá určiť spôsob rozprávania (ja-rozprávanie alebo on-rozprávanie)?",
+      "options": [
+        { "key": "A", "label": "Ty tvrdíš, že vieš syntetizovať akýkoľvek existujúci nápoj." },
+        { "key": "B", "label": "Robíš si zo mňa asi žarty." },
+        { "key": "C", "label": "Arthur zahodil šiesty pohár hnedej tekutiny." },
+        { "key": "D", "label": "Ochutnajte a podeľte sa." }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "passageId": "u3",
+      "text": "19. V ktorej možnosti je vyznačené slovo rovnakým slovným druhom ako v nasledujúcej vete: „Takže o to tu ide?“",
+      "options": [
+        { "key": "A", "label": "Chcem od teba iba šálku čaju." },
+        { "key": "B", "label": "Vylúhovaných vo vrelej vode." },
+        { "key": "C", "label": "Mlieko sa nalieva skôr než čaj." },
+        { "key": "D", "label": "Dá sa to povedať asi aj takto." }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "passageId": "u3",
+      "text": "20. Vypíš z prvého odseku ukážky slovo s opačným významom k slovu, ktoré označuje sklon posudzovať skutočnosti z horšej stránky.",
+      "accepted": ["optimizmom", "optimizmus"]
+    },
+    {
+      "id": 21,
+      "type": "wordset",
+      "passageId": "u3",
+      "text": "21. Napíš všetky tri vyznačené slová so správne doplnenými i/í/y/ý: „Čaj obsahoval zaujímavé zmes_. B_l_n_ dodávali nápoju arómu, zatiaľ čo kombinácia rôznych ob_ln_n pridávala jemný zemitý podtón.“ (oddeľ čiarkou)",
+      "requiredSet": ["zmesi", "byliny", "obilnín"]
+    },
+    {
+      "id": 22,
+      "type": "mcq",
+      "passageId": "napoleon",
+      "text": "22. Ktoré tvrdenie je podľa textu pravdivé?",
+      "options": [
+        { "key": "A", "label": "Film je premiérou režiséra Ridleyho Scotta vo filmovej brandži." },
+        { "key": "B", "label": "Jedinou témou, ktorú film zobrazuje, sú veľké vojenské úspechy." },
+        { "key": "C", "label": "Napoleon mal premyslené taktiky, niektoré sa dovtedy nevyužívali." },
+        { "key": "D", "label": "Ide o prvú časť dvojdielnej drámy, v ktorej zobrazuje vzostup cisára." }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 23,
+      "type": "mcq",
+      "passageId": "napoleon",
+      "text": "23. V ktorej možnosti je privlastňovacie prídavné meno z textu?",
+      "options": [
+        { "key": "A", "label": "Scottových záberov" },
+        { "key": "B", "label": "s láskou Jozefínou" },
+        { "key": "C", "label": "francúzskeho cisára" },
+        { "key": "D", "label": "bojových scén" }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "type": "text",
+      "text": "24. Dopíš do vety slovné spojenie „unikátny sob“ v správnom tvare množného čísla: „Počas expedície členovia výpravy s úžasom sledovali ___ v zasneženej divokej prírode.“",
+      "accepted": ["unikátne soby"]
+    },
+    {
+      "id": 25,
+      "type": "text",
+      "text": "25. Vypíš z vety plnovýznamové slovo, ktoré patrí medzi neohybné slovné druhy: „Autor bestsellerov, ktorý píše majstrovsky, potrebuje okrem výnimočných námetov disponovať ešte aj bohatou slovnou zásobou.“",
+      "accepted": ["majstrovsky"]
+    },
+    {
+      "id": 26,
+      "type": "mcq",
+      "text": "26. V ktorej možnosti sú vetné členy v rovnakom poradí ako vo vete: „Na istej lekárskej fakulte dal profesor anatómie študentom test.“?",
+      "options": [
+        { "key": "A", "label": "Na historicky prvom mikroskope nám vedec predviedol zaujímavý preparát." },
+        { "key": "B", "label": "V korune bútľavého stromu si veverička chystá zásoby na zimu." },
+        { "key": "C", "label": "Na miestnej zrekonštruovanej ceste žiaril semafor vo funkčne novom svetle." },
+        { "key": "D", "label": "V malej horskej dedine poskytol starosta obce obyvateľom pomoc." }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "type": "mcq",
+      "passageId": "kipling",
+      "text": "27. V ktorej možnosti je správne uvedený význam prvých dvoch veršov básne?",
+      "options": [
+        { "key": "A", "label": "Si skúsený a plný poznania." },
+        { "key": "B", "label": "Vždy zostávaš sám sebou." },
+        { "key": "C", "label": "Si vytrvalý a nevzdáš sa." },
+        { "key": "D", "label": "Vďaka úspechu si namyslený." }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "type": "text",
+      "text": "28. Vytvor z príslovky a príslušného slovesa v súvetí podstatné meno skladaním: „Každé ráno hľadel ďaleko za rieku, či sa nevracia Santiago s rybami.“",
+      "accepted": ["ďalekohľad"]
+    },
+    {
+      "id": 29,
+      "type": "text",
+      "text": "29. Dopíš podstatné meno mužského rodu z vety „To predstavuje vysoké percento všetkých druhov žijúcich pri lesných vodných plochách...“ v správnom tvare do vety: „Tieto vzácne ___ potrebujú vhodné podmienky na udržanie rovnováhy.“",
+      "accepted": ["druhy"]
+    },
+    {
+      "id": 30,
+      "type": "mcq",
+      "text": "30. Ktorú časticu treba doplniť na vynechané miesto tak, aby sa obsah tvrdenia spochybnil: „Usmievavé oči a neoblomné hodnoty ___ vo mne zanechali stopy.“?",
+      "options": [
+        { "key": "A", "label": "určite" },
+        { "key": "B", "label": "samozrejme" },
+        { "key": "C", "label": "možno" },
+        { "key": "D", "label": "chvalabohu" }
+      ],
+      "answer": "C"
+    }
+  ]
+}
+```[cite: 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]
