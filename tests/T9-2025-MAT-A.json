@@ -1,0 +1,328 @@
+{
+  "id": "T9-2025-MAT-A",
+  "year": 2025,
+  "subject": "MAT",
+  "variant": "A",
+  "code": "3311",
+  "title": "Matematika – Testovanie 9 2025 (Forma A)",
+  "passages": {
+    "mapa": {
+      "title": "Zadanie Mapa",
+      "text": "Adam si nakreslil mapu svojich najčastejších vychádzok a do tabuľky si poznačil vzdialenosti jednotlivých miest v krokoch.\nDom: Kostol 1600, Obchod 1280, Park 1860\nKostol: Dom 1600, Obchod ?, Park 790\nObchod: Dom 1280, Kostol ?, Park 572\nPark: Dom 1860, Kostol 790, Obchod 572",
+      "image": "assets/T9-2025-MAT-A/mapa.png"
+    },
+    "blister": {
+      "title": "Zadanie Balenie liekov",
+      "text": "Pôvodne bolo v jednom blistri 10 tabletiek, v jednej škatuľke 90 kusov (obr. 1, šírka 5,7 cm). Novým rozmiestnením je v jednom blistri 15 tabletiek (obr. 2, šírka 3,8 cm).",
+      "image": "assets/T9-2025-MAT-A/blister.png"
+    },
+    "podorys": {
+      "title": "Zadanie Pôdorys bytu",
+      "text": "Betónový strop je vo výške 260 cm. Rozmery: Predsieň 4×2 m, Spálňa 2×3 m, Obývacia izba + kuchyňa 4×5 m, Kúpeľňa 2×1 m.",
+      "image": "assets/T9-2025-MAT-A/podorys.png"
+    },
+    "hodinky": {
+      "title": "Zadanie Inteligentné hodinky",
+      "text": "Počty krokov Martina (po–ne): 2400, 9603, 9692, 9712, 11373, 7920, 3823.\nChôdza: Martin 1915 krokov (8:05–8:20, 1,36 km, 32 kcal); Laura 1148 krokov (9:15–9:25, 0,74 km, 16 kcal). Limit: aspoň 110 krokov za minútu.",
+      "image": "assets/T9-2025-MAT-A/hodinky.png"
+    },
+    "stavebnica": {
+      "title": "Zadanie Stavebnica",
+      "text": "Drevené paličky rôznej dĺžky v celých centimetroch (najkratšie 2 cm). Z každého druhu sa dá poskladať štvorec so stranou 18 cm z paličiek rovnakej dĺžky.",
+      "image": "assets/T9-2025-MAT-A/stavebnica.png"
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "number",
+      "text": "01. Vypočítaj hodnotu výrazu y^y^y + z (podľa zadania v PDF), ak x = 5, y = 2 a z = 8.",
+      "accepted": ["27"]
+    },
+    {
+      "id": 2,
+      "type": "number",
+      "text": "02. Vlak idúci priemernou rýchlosťou 80 km/h prejde trasu za 3,5 h. Koľko hodín bude trvať cesta pri rýchlosti 100 km/h? Výsledok uveď s presnosťou na desatiny.",
+      "accepted": ["2.8"],
+      "tol": 0.05
+    },
+    {
+      "id": 3,
+      "type": "number",
+      "text": "03. Otec, mama a tri deti (Alica, Božena, Cyril) idú v rade za sebou, prvý a posledný je rodič. Koľko je možností usporiadania?",
+      "accepted": ["12"]
+    },
+    {
+      "id": 4,
+      "type": "number",
+      "text": "04. Vyfarbujeme trojuholníky v sieti (1. krok: 1, 2. krok: +3, 3. krok: +6). Koľko trojuholníkov bude vyfarbených po piatich krokoch?",
+      "accepted": ["31"],
+      "image": "assets/T9-2025-MAT-A/q04.png"
+    },
+    {
+      "id": 5,
+      "type": "number",
+      "text": "05. Z 10 sov (4 žlté, 1 biela, 3 modré, 2 zelené) vybrali prvé dve deti zelenú a modrú. Aká je pravdepodobnosť, že 3. v poradí (Janko) vyberie modrú sovu? Výsledok uveď v percentách.",
+      "accepted": ["25"]
+    },
+    {
+      "id": 6,
+      "type": "number",
+      "passageId": "mapa",
+      "text": "06. Urči veľkosť ostrého uhla medzi cestou z kostola do obchodu a cestou z kostola do domu (v stupňoch).",
+      "accepted": ["53"]
+    },
+    {
+      "id": 7,
+      "type": "number",
+      "passageId": "mapa",
+      "text": "07. Koľko krokov Adam urobí, ak pôjde od kostola do obchodu najkratšou cestou?",
+      "accepted": ["960"]
+    },
+    {
+      "id": 8,
+      "type": "number",
+      "text": "08. Ak do automatu (deliteľné 3 aj 5 -> x + 1, inak -> x - 5) vložíme x = 870, ktoré číslo vypadne?",
+      "accepted": ["871"]
+    },
+    {
+      "id": 9,
+      "type": "number",
+      "text": "09. Model auta má mierku 1 : 50 a dĺžku 8 cm. Aká je skutočná dĺžka auta v metroch?",
+      "accepted": ["4"]
+    },
+    {
+      "id": 10,
+      "type": "number",
+      "passageId": "blister",
+      "text": "10. O koľko menej blistrov bude v jednej škatuľke (90 tabletiek) pri novom rozmiestnení?",
+      "accepted": ["3"]
+    },
+    {
+      "id": 11,
+      "type": "number",
+      "passageId": "blister",
+      "text": "11. O koľko cm² sa zmenší povrch novej škatuľky, ak sa jej šírka zmení z 5,7 cm na 3,8 cm?",
+      "accepted": ["57"]
+    },
+    {
+      "id": 12,
+      "type": "number",
+      "text": "12. Koľko metrov meria Tatianina trať okolo piatich kruhových záhonov? Počítaj s π = 3,14.",
+      "accepted": ["1800"],
+      "image": "assets/T9-2025-MAT-A/q12.png"
+    },
+    {
+      "id": 13,
+      "type": "number",
+      "passageId": "podorys",
+      "text": "13. Koľko m² je potrebné vymaľovať na stene s oknom 2 m × 1,5 m? Výsledok uveď s presnosťou na desatiny.",
+      "accepted": ["7.4"],
+      "tol": 0.05
+    },
+    {
+      "id": 14,
+      "type": "number",
+      "passageId": "podorys",
+      "text": "14. Koľko m³ vzduchu sa zmestí do prázdnej spálne, ak je strop znížený o 20 cm? Výsledok uveď s presnosťou na desatiny.",
+      "accepted": ["14.4"],
+      "tol": 0.05
+    },
+    {
+      "id": 15,
+      "type": "number",
+      "passageId": "hodinky",
+      "text": "15. Vypočítaj priemerný denný počet krokov Martina v tomto týždni.",
+      "accepted": ["7789"]
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "passageId": "hodinky",
+      "text": "16. Kto z nich prešiel priemerne aspoň 110 krokov za minútu?",
+      "options": [
+        { "key": "A", "label": "prešli obidvaja" },
+        { "key": "B", "label": "neprešiel ani jeden" },
+        { "key": "C", "label": "prešiel len Martin" },
+        { "key": "D", "label": "prešla len Laura" }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "type": "mcq",
+      "text": "17. Rozdiel teploty v kabíne (21,7 °C) a mimo lietadla (-55,4 °C) je:",
+      "options": [
+        { "key": "A", "label": "77,1 °C" },
+        { "key": "B", "label": "33,7 °C" },
+        { "key": "C", "label": "-33,7 °C" },
+        { "key": "D", "label": "-77,1 °C" }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "text": "18. Daný je výraz T = 20a - (8a : 4)·2 - 5. V ktorej možnosti sa T rovná U?",
+      "options": [
+        { "key": "A", "label": "U = 6a - 5" },
+        { "key": "B", "label": "U = 16a - 5" },
+        { "key": "C", "label": "U = 11a" },
+        { "key": "D", "label": "U = 36a - 5" }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "text": "19. Juraj si rok mesačne odkladal 200 € a rodičia pridali 10 %. Cena najdrahšieho bicykla, ktorý si môže kúpiť:",
+      "options": [
+        { "key": "A", "label": "2 200 €" },
+        { "key": "B", "label": "2 400 €" },
+        { "key": "C", "label": "2 600 €" },
+        { "key": "D", "label": "2 900 €" }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "text": "20. Eva zjedla 1/4 koláča a Daniel 1/4 zo zvyšku. Aká časť koláča zostala na plechu?",
+      "options": [
+        { "key": "A", "label": "1/16" },
+        { "key": "B", "label": "13/16" },
+        { "key": "C", "label": "9/16" },
+        { "key": "D", "label": "3/4" }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "type": "mcq",
+      "passageId": "stavebnica",
+      "text": "21. Koľko paličiek dlhých 3 cm je potrebných na poskladanie štvorca so stranou 18 cm?",
+      "options": [
+        { "key": "A", "label": "36" },
+        { "key": "B", "label": "24" },
+        { "key": "C", "label": "12" },
+        { "key": "D", "label": "6" }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "type": "mcq",
+      "passageId": "stavebnica",
+      "text": "22. Koľko rôznych dĺžok môžu mať paličky v stavebnici?",
+      "options": [
+        { "key": "A", "label": "6" },
+        { "key": "B", "label": "5" },
+        { "key": "C", "label": "3" },
+        { "key": "D", "label": "2" }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "type": "mcq",
+      "text": "23. Koľko čiernych guliek má rovnakú hmotnosť ako šesť bielych?",
+      "options": [
+        { "key": "A", "label": "20" },
+        { "key": "B", "label": "12" },
+        { "key": "C", "label": "8" },
+        { "key": "D", "label": "3" }
+      ],
+      "answer": "D",
+      "image": "assets/T9-2025-MAT-A/q23.png"
+    },
+    {
+      "id": 24,
+      "type": "mcq",
+      "text": "24. Z 80 detí uviedli: rybičky 17,5 %, mačka 25 %, pes 22,5 %, zajac 20 %. Koľko detí uviedlo korytnačku?",
+      "options": [
+        { "key": "A", "label": "18" },
+        { "key": "B", "label": "16" },
+        { "key": "C", "label": "14" },
+        { "key": "D", "label": "12" }
+      ],
+      "answer": "D",
+      "image": "assets/T9-2025-MAT-A/q24.png"
+    },
+    {
+      "id": 25,
+      "type": "mcq",
+      "text": "25. Stavba z 3 kociek (hrana 4 cm). Použili sa 2 kocky (3 cm) a 8 kociek (2 cm). Koľko kociek (1 cm) treba na dokončenie?",
+      "options": [
+        { "key": "A", "label": "74" },
+        { "key": "B", "label": "64" },
+        { "key": "C", "label": "56" },
+        { "key": "D", "label": "142" }
+      ],
+      "answer": "A",
+      "image": "assets/T9-2025-MAT-A/q25.png"
+    },
+    {
+      "id": 26,
+      "type": "mcq",
+      "text": "26. Dotýkajúce sa kružnice k1(S1, 4 cm), k2(S2, 5 cm), k3(S3, 3 cm). Vypočítaj obvod trojuholníka S1S2S3.",
+      "options": [
+        { "key": "A", "label": "24 cm" },
+        { "key": "B", "label": "21 cm" },
+        { "key": "C", "label": "20 cm" },
+        { "key": "D", "label": "12 cm" }
+      ],
+      "answer": "A",
+      "image": "assets/T9-2025-MAT-A/q26.png"
+    },
+    {
+      "id": 27,
+      "type": "mcq",
+      "text": "27. Ktoré tvrdenie o rovnoramennom lichobežníku ABCD so základňou AB (M stred AD) je nepravdivé?",
+      "options": [
+        { "key": "A", "label": "Strany AB a CD sú rovnobežné." },
+        { "key": "B", "label": "Bod M je rovnako vzdialený od bodu B aj od bodu C." },
+        { "key": "C", "label": "Výška lichobežníka je menšia ako dĺžka strany BC." },
+        { "key": "D", "label": "Uhly BAD a ABC sú zhodné." }
+      ],
+      "answer": "B",
+      "image": "assets/T9-2025-MAT-A/q27.png"
+    },
+    {
+      "id": 28,
+      "type": "mcq",
+      "text": "28. Ktorá možnosť je riešením rovnice (6x - 5) / 4 = 2x - 3?",
+      "options": [
+        { "key": "A", "label": "-8,5" },
+        { "key": "B", "label": "2" },
+        { "key": "C", "label": "3,5" },
+        { "key": "D", "label": "4" }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "type": "mcq",
+      "text": "29. Cyklista prešiel v júni 500 km a zvyšuje vzdialenosť o 20 % mesačne. Koľko km prejde v septembri?",
+      "options": [
+        { "key": "A", "label": "840" },
+        { "key": "B", "label": "800" },
+        { "key": "C", "label": "720" },
+        { "key": "D", "label": "864" }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "type": "mcq",
+      "text": "30. Ktoré tvrdenie o teplomere na obrázku je nepravdivé?",
+      "options": [
+        { "key": "A", "label": "Teplomer ukazuje približne 15 °C." },
+        { "key": "B", "label": "Teplomer ukazuje približne 60 °F." },
+        { "key": "C", "label": "Ak teplota klesne o 40 °F, bude ukazovať približne 20 °C." },
+        { "key": "D", "label": "Ak teplota klesne o 40 °C, bude ukazovať približne -13 °F." }
+      ],
+      "answer": "C",
+      "image": "assets/T9-2025-MAT-A/q30.png"
+    }
+  ]
+}
