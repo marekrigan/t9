@@ -11,7 +11,7 @@
   <main class="app">
     <header class="topbar">
       <div>
-        <h1>Testovanie 9 – PoC</h1>
+        <h1>Testovanie 9</h1>
         <small id="syncStatus">Fronta: 0</small>
       </div>
       <button id="btnFlush" type="button">Odoslať frontu</button>
@@ -19,17 +19,24 @@
 
     <section id="setupCard" class="card">
       <label>
-        Apps Script Web App URL
-        <input id="webhookUrl" type="url" placeholder="https://script.google.com/macros/s/.../exec" />
-      </label>
-      <label>
-        Meno / profil žiaka
-        <input id="studentName" type="text" value="Syn" />
+        Apps Script Web App URL (uloží sa len v tomto zariadení)
+        <input id="webhookUrl" type="url" placeholder="https://script.google.com/macros/s/.../exec" autocomplete="off" />
       </label>
       <div class="row">
-        <select id="testSelect"></select>
+        <label class="grow">
+          Voliteľný token (ak ho máte v Code.gs)
+          <input id="webhookToken" type="password" placeholder="nepovinné" autocomplete="off" />
+        </label>
+        <label class="grow">
+          Meno / profil žiaka
+          <input id="studentName" type="text" value="Syn" />
+        </label>
+      </div>
+      <div class="row">
+        <select id="testSelect" class="grow"></select>
         <button id="btnStart" type="button">Spustiť test</button>
       </div>
+      <small id="setupHint" class="hint"></small>
     </section>
 
     <section id="quizCard" class="card hidden">
@@ -37,13 +44,19 @@
         <span id="qProgress"></span>
         <span id="qTimer">0.0 s</span>
       </div>
-<details id="qContextBox" class="context-box hidden">
-  <summary id="qContextTitle">Text / zadanie</summary>
-  <div id="qContext"></div>
-</details>
+
+      <details id="qContextBox" class="context-box hidden">
+        <summary id="qContextTitle">Text / zadanie</summary>
+        <div id="qContext"></div>
+      </details>
+
       <h2 id="qText"></h2>
-      <img id="qImage" class="q-image hidden" alt="Zadanie" />
+
+      <img id="qImage" class="q-image hidden" alt="" />
+      <small id="qImageMissing" class="missing-note hidden"></small>
+
       <div id="qInputArea"></div>
+
       <div class="actions">
         <button id="btnSubmitAnswer" type="button">Vyhodnotiť a uložiť</button>
         <button id="btnNext" type="button" class="hidden">Ďalšia otázka</button>
@@ -58,7 +71,6 @@
     </section>
   </main>
 
-  <script src="tests.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
