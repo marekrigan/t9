@@ -1,0 +1,141 @@
+{
+  "id": "T9-2026-MAT-A",
+  "year": 2026,
+  "subject": "MAT",
+  "variant": "A",
+  "title": "Matematika – Testovanie 9 2026 (Variant A)",
+  "passages": {
+    "postavy": {
+      "title": "Tabuľka postavičiek",
+      "text": "Čarodejník: Aarez, Moray | Bojovník: Habeeb, Rhoan, Abir | Remeselník: Padraig, Lukmaan, Hamza."
+    },
+    "bazen": {
+      "title": "Zadanie Bazén",
+      "text": "Bazén 5 m × 3 m, hĺbka 1,6 m. Vonkajší obvod drevenej podlahy 6 m × 4 m.",
+      "image": "assets/T9-2026-MAT-A/bazen.png"
+    },
+    "paradajky": {
+      "title": "Zadanie Paradajky",
+      "text": "S1: 6×5 (15–19 g), S2 PEDRO F1: 4×10 (120–136 g), S3: 4×7 (8–13 g), S4: 6×7 (15–20 g).",
+      "image": "assets/T9-2026-MAT-A/paradajky.png"
+    }
+  },
+  "questions": [
+    { "id": 1, "type": "number", "passageId": "postavy", "text": "01. Koľko rôznych trojíc má hráč na výber?", "accepted": ["18"] },
+    { "id": 2, "type": "number", "text": "02. Obsadenosť stúpla z 84 % na 92 % príchodom 22 ľudí. Kapacita kinosály:", "accepted": ["275"] },
+    { "id": 3, "type": "number", "text": "03. Veľkosť uhla ρ v trojuholníku ABC (v °):", "accepted": ["20"], "image": "assets/T9-2026-MAT-A/q03.png" },
+    { "id": 4, "type": "number", "text": "04. Dĺžka ráfika medzi dvoma z 36 úchytov (mm, na desatiny):", "accepted": ["54.3"], "tol": 0.05, "image": "assets/T9-2026-MAT-A/q04.png" },
+    { "id": 5, "type": "number", "text": "05. Predalo sa 696 kg zemiakov (8/9 zásob). Celkové zásoby (kg):", "accepted": ["783"] },
+    { "id": 6, "type": "number", "text": "06. Obsah mnohouholníka v štvorcovej sieti (cm²):", "accepted": ["6"], "image": "assets/T9-2026-MAT-A/q06.png" },
+    { "id": 7, "type": "number", "text": "07. Čerpadlá 2:3, slabšie 360 l / 3 h. Výkonnejšie za 1 h (l):", "accepted": ["180"] },
+    { "id": 8, "type": "number", "text": "08. Priemer 6 žiakov 57 h; 0, 0, 107, 23, Cyril = 3× Emil. Emil (h):", "accepted": ["53"] },
+    { "id": 9, "type": "number", "text": "09. Svetlá 8 s, 5 s, 3 s bliknú opäť naraz najskôr po (s):", "accepted": ["120"] },
+    { "id": 10, "type": "number", "text": "10. 2 bagre, 4 h, 200 m -> koľko bagrov na 1200 m za 8 h:", "accepted": ["6"] },
+    { "id": 11, "type": "number", "text": "11. 100 g šunky = 0,88 €. Cena za 125 g (€):", "accepted": ["1.1", "1.10"], "tol": 0.001 },
+    { "id": 12, "type": "number", "text": "12. Percento žiakov so známkou lepšou ako 4:", "accepted": ["81"], "image": "assets/T9-2026-MAT-A/q12.png" },
+    { "id": 13, "type": "number", "text": "13. Hodnota 3(x + 1) - x pre x = -2:", "accepted": ["-1"] },
+    { "id": 14, "type": "number", "text": "14. Percento študentov (60–80 kg a 160–180 cm):", "accepted": ["20"], "image": "assets/T9-2026-MAT-A/q14.png" },
+    { "id": 15, "type": "number", "passageId": "bazen", "text": "15. Dĺžka plota okolo podlahy (1 m otvor) v m:", "accepted": ["19"] },
+    { "id": 16, "type": "mcq", "passageId": "bazen", "text": "16. Plocha podlahy na natretie zhora (m²):", "options": [{ "key": "A", "label": "9" }, { "key": "B", "label": "12" }, { "key": "C", "label": "15" }, { "key": "D", "label": "24" }], "answer": "A" },
+    { "id": 17, "type": "mcq", "passageId": "bazen", "text": "17. Napúšťanie bazéna do 1,4 m (100 l/min) v h:", "options": [{ "key": "A", "label": "35" }, { "key": "B", "label": "3,5" }, { "key": "C", "label": "21" }, { "key": "D", "label": "2,1" }], "answer": "B" },
+    { "id": 18, "type": "mcq", "text": "18. Čím cestovala Ema?", "options": [{ "key": "A", "label": "autom" }, { "key": "B", "label": "bicyklom" }, { "key": "C", "label": "vlakom" }, { "key": "D", "label": "nedá sa určiť" }], "answer": "B" },
+    { "id": 19, "type": "mcq", "text": "19. Nesprávne tvrdenie o trojuholníku ABC:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "C" },
+    { "id": 20, "type": "mcq", "text": "20. Najmenej a najviac za 10 pelendrekov:", "options": [{ "key": "A", "label": "6 € a 10 €" }, { "key": "B", "label": "5,40 € a 9 €" }, { "key": "C", "label": "6,40 € a 9,60 €" }, { "key": "D", "label": "7 € a 10,60 €" }], "answer": "C" },
+    { "id": 21, "type": "mcq", "passageId": "paradajky", "text": "21. Percento rastlín v najpočetnejšom sektore:", "options": [{ "key": "A", "label": "20" }, { "key": "B", "label": "21" }, { "key": "C", "label": "29" }, { "key": "D", "label": "30" }], "answer": "D" },
+    { "id": 22, "type": "mcq", "passageId": "paradajky", "text": "22. Najmenej kusov PEDRO F1 na 2,5 kg:", "options": [{ "key": "A", "label": "18" }, { "key": "B", "label": "19" }, { "key": "C", "label": "132" }, { "key": "D", "label": "167" }], "answer": "B" },
+    { "id": 23, "type": "mcq", "text": "23. Ktoré tvrdenie neplatí?", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "C" },
+    { "id": 24, "type": "mcq", "text": "24. Ktoré dve tvrdenia sú nepravdivé?", "options": [{ "key": "A", "label": "T1 a T3" }, { "key": "B", "label": "T2 a T3" }, { "key": "C", "label": "T3 a T4" }, { "key": "D", "label": "T1 a T2" }], "answer": "D" },
+    { "id": 25, "type": "mcq", "text": "25. Pravdivé tvrdenie (1 : 15 000 000):", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "A" },
+    { "id": 26, "type": "mcq", "text": "26. Povrch telesa z dvoch kvádrov:", "options": [{ "key": "A", "label": "200 cm²" }, { "key": "B", "label": "175 cm²" }, { "key": "C", "label": "150 cm²" }, { "key": "D", "label": "125 cm²" }], "answer": "B", "image": "assets/T9-2026-MAT-A/q26.png" },
+    { "id": 27, "type": "mcq", "text": "27. Rozloha Európy v tvare a·10^n:", "options": [{ "key": "A", "label": "1,018·10^4" }, { "key": "B", "label": "1,018·10^5" }, { "key": "C", "label": "1,018·10^6" }, { "key": "D", "label": "1,018·10^7" }], "answer": "D" },
+    { "id": 28, "type": "mcq", "text": "28. Pravdivé tvrdenie pre číslo a:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "B", "image": "assets/T9-2026-MAT-A/q28.png" },
+    { "id": 29, "type": "mcq", "text": "29. Kedy najneskôr zadať tlač 100 fototapiet:", "options": [{ "key": "A", "label": "o 6. h ráno" }, { "key": "B", "label": "o 6. h večer" }, { "key": "C", "label": "o 8. h ráno" }, { "key": "D", "label": "o 8. h večer" }], "answer": "A" },
+    { "id": 30, "type": "mcq", "text": "30. Poradie autorov zľava doprava:", "options": [{ "key": "A", "label": "Jana, Vojtech, Anna, Tibor" }, { "key": "B", "label": "Anna, Tibor, Jana, Vojtech" }, { "key": "C", "label": "Jana, Tibor, Anna, Vojtech" }, { "key": "D", "label": "Anna, Vojtech, Jana, Tibor" }], "answer": "C", "image": "assets/T9-2026-MAT-A/q30.png" }
+  ]
+}
+```[cite: 1, 2, 3, 6, 8, 12, 24]
+
+#### `tests/T9-2026-SJL-A.json`
+```json
+{
+  "id": "T9-2026-SJL-A",
+  "year": 2026,
+  "subject": "SJL",
+  "variant": "A",
+  "title": "Slovenský jazyk – Testovanie 9 2026 (Variant A)",
+  "passages": {
+    "u1": {
+      "title": "Ukážka 1 – Doprava a ovzdušie",
+      "text": "V EÚ vzniká v doprave takmer 30 % emisií CO2. Cestná doprava 72 % (automobily 60,7 %, ťažké nákladné 26,2 %, ľahké 11,9 %, motocykle 1,2 %), vodná 13,6 %, letectvo 13,4 %, železnice 0,5 %, ostatné 0,5 %. Opatrenia: nízkoemisné zóny, MHD, cyklotrasy, hybridy.",
+      "image": "assets/T9-2026-SJL-A/u1-graf.png"
+    },
+    "u2": {
+      "title": "Ukážka 2 – Veľké knižné putovanie",
+      "text": "Červená čiapočka dostáva nepodpísané pohľadnice; babička odchádza v marci do Piešťan. Indície: 00:00 obrázok, 12:00 text, 16:00 rozhovor. Hádať možno opakovane do konca mesiaca."
+    },
+    "u3": {
+      "title": "Ukážka 3 – Stratený svet",
+      "text": "Profesor Murray mal nevhodný prejav (prečerpávanie cez upchatú rúru). Waldron hovoril o prehistórii; prerušil ho profesor Challenger."
+    }
+  },
+  "questions": [
+    { "id": 1, "type": "mcq", "passageId": "u1", "text": "01. Pravdivé tvrdenie z grafu:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "A" },
+    { "id": 2, "type": "mcq", "passageId": "u1", "text": "02. Z ukážky vyplýva, že:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "D" },
+    { "id": 3, "type": "mcq", "passageId": "u1", "text": "03. Nesprávna kľúčová informácia:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "C" },
+    { "id": 4, "type": "mcq", "passageId": "u1", "text": "04. Zhodný prívlastok:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "B" },
+    { "id": 5, "type": "mcq", "passageId": "u1", "text": "05. Pravopisná chyba:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "C" },
+    { "id": 6, "type": "text", "passageId": "u1", "text": "06. Zložené slovo (nízke emisie):", "accepted": ["nízkoemisné", "nízkoemisný"] },
+    { "id": 7, "type": "text", "passageId": "u1", "text": "07. Slovo cudzieho pôvodu (dva druhy pohonov):", "accepted": ["hybridov", "hybrid", "hybridy"] },
+    { "id": 8, "type": "mcq", "passageId": "u2", "text": "08. Tvrdenie o pohľadniciach:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "A" },
+    { "id": 9, "type": "mcq", "passageId": "u2", "text": "09. Nepravdivé tvrdenie o pravidlách:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "C" },
+    { "id": 10, "type": "mcq", "passageId": "u2", "text": "10. Druh knižného príbehu:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "B" },
+    { "id": 11, "type": "mcq", "passageId": "u2", "text": "11. Vypustenie častíc z vety:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "D" },
+    { "id": 12, "type": "mcq", "passageId": "u2", "text": "12. Rovnaký slovesný spôsob ako „Využi“:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "A" },
+    { "id": 13, "type": "text", "passageId": "u2", "text": "13. Pomnožné podstatné meno (3. odsek):", "accepted": ["do piešťan", "piešťany"] },
+    { "id": 14, "type": "text", "passageId": "u2", "text": "14. 2. stupeň (veľká zábava):", "accepted": ["väčšia"] },
+    { "id": 15, "type": "mcq", "passageId": "u3", "text": "15. Pravdivá informácia:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "C" },
+    { "id": 16, "type": "mcq", "passageId": "u3", "text": "16. Tvrdenie o prednášajúcich:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "D" },
+    { "id": 17, "type": "mcq", "passageId": "u3", "text": "17. Prirovnanie prejavu:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "C" },
+    { "id": 18, "type": "mcq", "passageId": "u3", "text": "18. Správne vykanie:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "D" },
+    { "id": 19, "type": "mcq", "passageId": "u3", "text": "19. Iný slovný druh:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "B" },
+    { "id": 20, "type": "text", "passageId": "u3", "text": "20. Slovo deliteľné na slabiky s 1 samohláskou:", "accepted": ["dlhý"] },
+    { "id": 21, "type": "text", "passageId": "u3", "text": "21. Druhové privlastňovacie prídavné meno (jašter):", "accepted": ["jašterích"] },
+    { "id": 22, "type": "mcq", "text": "22. Veta s prístavkom:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "D" },
+    { "id": 23, "type": "mcq", "text": "23. Žáner reklamného sloganu:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "A" },
+    { "id": 24, "type": "text", "text": "24. Krajina pôvodu v tvare prídavného mena:", "accepted": ["rakúske"] },
+    { "id": 25, "type": "text", "text": "25. Číslovka 7 slovom (v lokalitách):", "accepted": ["v siedmich", "siedmich"] },
+    { "id": 26, "type": "mcq", "text": "26. Rovnaký slovný druh:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "C" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "A" },
+    { "id": 27, "type": "mcq", "text": "27. Na čo odkazuje zámeno v piesni:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "B" },
+    { "id": 28, "type": "text", "text": "28. Dvojslovné spojenie (nové sily):", "accepted": ["druhý dych"] },
+    { "id": 29, "type": "wordset", "text": "29. 3 pojmy z batoha v abecednom poradí:", "requiredSet": ["pohoda", "radosť", "úsmev"], "image": "assets/T9-2026-SJL-A/q29-batoh.png" },
+    { "id": 30, "type": "mcq", "text": "30. Doplnenie len podstatného mena:", "options": [{ "key": "A", "label": "A" }, { "key": "B", "label": "B" }, { "key": "C", "label": "C" }, { "key": "D", "label": "D" }], "answer": "B" }
+  ]
+}
+```[cite: 13, 14, 16, 18, 20, 23]
+
+#### `tests/T9-2025-MAT-A.json` a `tests/T9-2025-SJL-A.json`
+Použijú presne tú istú schému (`id`, `year`, `subject`, `variant`, `title`, `passages`, `questions`) s odpoveďami z kľúčov pre 2025 (MAT: 27, 2.8, 12, 31, 25, 53, 960, 871, 4, 3, 57, 1800, 7.4, 14.4, 7789, A, A, B, C, C, B, B, D, D, A, A, B, C, D, C; SJL: D, B, D, C, A, ikonický, dvadsať jeden/dvadsaťjeden, A, A, D, C, A, finále, Elena, B, D, B, C, A, optimizmom/optimizmus, zmesi/byliny/obilnín, C, A, unikátne soby, majstrovsky, D, B, ďalekohľad, druhy, C)[cite: 26, 27, 28, 37, 38, 39].
+
+### Poznámka k `Code.gs` (s voliteľným tokenom)
+```javascript
+const EXPECTED_TOKEN = ""; // Ak nechcete token, nechajte prázdne
+
+function doPost(e) {
+  const data = JSON.parse(e.postData.contents);
+  if (EXPECTED_TOKEN && data.token !== EXPECTED_TOKEN) {
+    return ContentService.createTextOutput("Forbidden");
+  }
+  const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
+  if (sheet.getLastRow() === 0) {
+    sheet.appendRow([
+      "Timestamp", "Student", "TestId", "Subject",
+      "QuestionId", "UserAnswer", "ExpectedAnswer", "IsCorrect", "DurationSec"
+    ]);
+  }
+  sheet.appendRow([
+    data.timestamp, data.student, data.testId, data.subject,
+    data.questionId, data.userAnswer, data.expectedAnswer, data.isCorrect, data.durationSec
+  ]);
+  return ContentService.createTextOutput(JSON.stringify({ ok: true }))
+    .setMimeType(ContentService.MimeType.JSON);
+}
