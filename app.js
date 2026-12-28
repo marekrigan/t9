@@ -82,10 +82,19 @@ function renderQuestion() {
   const q = currentTest.questions[idx];
   $("qProgress").textContent = `${currentTest.subject} • Otázka ${idx + 1} / ${currentTest.questions.length}`;
   $("qText").textContent = q.text;
-  $("qContext").textContent = "";
   $("feedback").className = "feedback hidden";
   $("btnSubmitAnswer").classList.remove("hidden");
   $("btnNext").classList.add("hidden");
+
+  if (q.context) {
+    $("qContextTitle").textContent = q.contextTitle || "Text / zadanie";
+    $("qContext").textContent = q.context;
+    $("qContextBox").classList.remove("hidden");
+    $("qContextBox").open = true;
+  } else {
+    $("qContextBox").classList.add("hidden");
+    $("qContextBox").open = false;
+  }
 
   if (q.image) {
     $("qImage").src = q.image;
@@ -100,17 +109,16 @@ function renderQuestion() {
     const box = document.createElement("div");
     box.className = "options";
     q.options.forEach((opt) => {
-      const code = opt.trim()[0];
       const lbl = document.createElement("label");
       lbl.className = "opt";
-      lbl.innerHTML = `<input type="radio" name="mcq" value="${code}" /> <span>${opt}</span>`;
+      lbl.innerHTML = `<input type="radio" name="mcq" value="${opt.key}" /> <span><strong>${opt.key}.</strong> ${opt.label}</span>`;
       box.appendChild(lbl);
     });
     area.appendChild(box);
   } else {
     const inp = document.createElement("input");
     inp.id = "ansInput";
-    inp.type = q.type === "number" ? "text" : "text";
+    inp.type = "text";
     inp.inputMode = q.type === "number" ? "decimal" : "text";
     inp.placeholder = q.type === "wordset" ? "napr. pohoda, radosť, úsmev" : "Zadajte odpoveď";
     area.appendChild(inp);
