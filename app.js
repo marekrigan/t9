@@ -2,13 +2,13 @@ const QUEUE_KEY = "t9_queue_v1";
 const CFG_KEY = "t9_cfg_v1";
 
 const $ = (id) => document.getElementById(id);
+
 let currentTest = null;
 let idx = 0;
 let qStartMs = 0;
 let testStartMs = 0;
 let timerInterval = null;
 let score = 0;
-let lastCorrect = null;
 
 function norm(s) {
   return String(s ?? "")
@@ -18,21 +18,34 @@ function norm(s) {
     .replace(/\s+/g, " ");
 }
 
+function getExpectedText(q) {
+  if (q.type === "mcq") return q.answer;
+  if (q.type === "wordset") return (q.requiredSet || []).join(", ");
+  return (q.accepted || []).join(" / ");
+}
+
 function checkAnswer(q, rawVal) {
   if (q.type === "mcq") return rawVal === q.answer;
   if (q.type === "wordset") {
     const parts = norm(rawVal).split(/[,;\-\s]+/).filter(Boolean).sort();
-    const target = [...q.requiredSet].map(norm).sort();
-    return parts.length === 3 && parts.every((v, i) => v === target[i]);
+    const target = (q.requiredSet || []).map(norm).sort();
+    return parts.length === target.length && parts.every((v, i) => v === target[i]);
   }
   const nVal = norm(rawVal);
-  if (q.type === "number" && q.tol) {
+  if (q.type === "number" && typeof q.tol === "number") {
     const num = Number(nVal);
     if (!Number.isNaN(num)) {
-      return q.accepted.some((a) => Math.abs(num - Number(a)) <= q.tol);
+      return (q.accepted || []).some((a) => Math.abs(num - Number(a)) <= q.tol);
     }
   }
-  return q.accepted.map(norm).includes(nVal);
+  return (q.accepted || []).map(norm).includes(nVal);
+}
+
+function loadCfg() {
+  try { return JSON.parse(localStorage.getItem(CFG_KEY) || "{}"); } catch { return {}; }
+}
+function saveCfg(cfg) {
+  localStorage.setItem(CFG_KEY, JSON.stringify(cfg));
 }
 
 function loadQueue() {
@@ -43,17 +56,23 @@ function saveQueue(q) {
   $("syncStatus").textContent = `Fronta: ${q.length}`;
 }
 
-async function sendRow(row) {
-  const url = $("webhookUrl").value.trim();
+function getEndpointConfig() {
+  const cfg = loadCfg();
+  const url = $("webhookUrl").value.trim() || cfg.webhookUrl || "";
+  const token = $("webhookToken").value.trim() || cfg.webhookToken || "";
+  const student = $("studentName").value.trim() || cfg.studentName || "Syn";
+  return { url, token, student };
+}
+
+async function sendRow(row, endpointUrl) {
   const queue = loadQueue();
-  if (!url) {
+  if (!endpointUrl) {
     queue.push(row);
     saveQueue(queue);
     return false;
   }
   try {
-    // Apps Script Web App často vyžaduje no-cors pri priamom fetch z prehliadača
-    await fetch(url, {
+    await fetch(endpointUrl, {
       method: "POST",
       mode: "no-cors",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
@@ -68,27 +87,56 @@ async function sendRow(row) {
 }
 
 async function flushQueue() {
+  const { url } = getEndpointConfig();
+  if (!url) return;
   const queue = loadQueue();
   if (!queue.length) return;
   const remaining = [];
   for (const row of queue) {
-    const ok = await sendRow(row);
+    const ok = await sendRow(row, url);
     if (!ok) remaining.push(row);
   }
   saveQueue(remaining);
 }
 
+function renderImage(q, passage) {
+  const img = $("qImage");
+  const note = $("qImageMissing");
+  const src = q.image || passage?.image || "";
+
+  img.onerror = null;
+  if (!src) {
+    img.removeAttribute("src");
+    img.classList.add("hidden");
+    note.classList.add("hidden");
+    return;
+  }
+
+  img.alt = `Chýba obrázok: ${src}`;
+  note.textContent = `Chýba súbor: ${src}`;
+  note.classList.add("hidden");
+  img.classList.remove("hidden");
+
+  img.onerror = () => {
+    img.onerror = null;
+    note.classList.remove("hidden");
+  };
+  img.src = src;
+}
+
 function renderQuestion() {
   const q = currentTest.questions[idx];
-  $("qProgress").textContent = `${currentTest.subject} • Otázka ${idx + 1} / ${currentTest.questions.length}`;
+  const passage = q.passageId ? currentTest.passages?.[q.passageId] : null;
+
+  $("qProgress").textContent = `${currentTest.subject} ${currentTest.year} • Otázka ${idx + 1} / ${currentTest.questions.length}`;
   $("qText").textContent = q.text;
   $("feedback").className = "feedback hidden";
   $("btnSubmitAnswer").classList.remove("hidden");
   $("btnNext").classList.add("hidden");
 
-  if (q.context) {
-    $("qContextTitle").textContent = q.contextTitle || "Text / zadanie";
-    $("qContext").textContent = q.context;
+  if (passage) {
+    $("qContextTitle").textContent = passage.title || "Text / zadanie";
+    $("qContext").textContent = passage.text || "";
     $("qContextBox").classList.remove("hidden");
     $("qContextBox").open = true;
   } else {
@@ -96,19 +144,14 @@ function renderQuestion() {
     $("qContextBox").open = false;
   }
 
-  if (q.image) {
-    $("qImage").src = q.image;
-    $("qImage").classList.remove("hidden");
-  } else {
-    $("qImage").classList.add("hidden");
-  }
+  renderImage(q, passage);
 
   const area = $("qInputArea");
   area.innerHTML = "";
   if (q.type === "mcq") {
     const box = document.createElement("div");
     box.className = "options";
-    q.options.forEach((opt) => {
+    (q.options || []).forEach((opt) => {
       const lbl = document.createElement("label");
       lbl.className = "opt";
       lbl.innerHTML = `<input type="radio" name="mcq" value="${opt.key}" /> <span><strong>${opt.key}.</strong> ${opt.label}</span>`;
@@ -146,9 +189,8 @@ async function submitAnswer() {
 
   const isCorrect = checkAnswer(q, userAns);
   if (isCorrect) score += 1;
-  lastCorrect = isCorrect;
 
-  const expected = q.answer || (q.requiredSet ? q.requiredSet.join(", ") : q.accepted.join(" / "));
+  const expected = getExpectedText(q);
   const fb = $("feedback");
   fb.className = `feedback ${isCorrect ? "ok" : "bad"}`;
   fb.textContent = `${isCorrect ? "Správne" : "Nesprávne"} (${durationSec} s) • Kľúč: ${expected}`;
@@ -157,9 +199,10 @@ async function submitAnswer() {
   $("btnSubmitAnswer").classList.add("hidden");
   $("btnNext").classList.remove("hidden");
 
-  await sendRow({
+  const { url, token, student } = getEndpointConfig();
+  const row = {
     timestamp: new Date().toISOString(),
-    student: $("studentName").value.trim(),
+    student,
     testId: currentTest.id,
     subject: currentTest.subject,
     questionId: q.id,
@@ -167,28 +210,49 @@ async function submitAnswer() {
     expectedAnswer: expected,
     isCorrect: isCorrect ? 1 : 0,
     durationSec
+  };
+  if (token) row.token = token;
+
+  await sendRow(row, url);
+}
+
+async function loadCatalog() {
+  const res = await fetch("tests/index.json");
+  const list = await res.json();
+  const sel = $("testSelect");
+  sel.innerHTML = "";
+  list.forEach((item) => {
+    const opt = document.createElement("option");
+    opt.value = item.id;
+    opt.textContent = item.title;
+    sel.appendChild(opt);
   });
 }
 
-function init() {
-  const cfg = JSON.parse(localStorage.getItem(CFG_KEY) || "{}");
+async function init() {
+  const cfg = loadCfg();
   if (cfg.webhookUrl) $("webhookUrl").value = cfg.webhookUrl;
+  if (cfg.webhookToken) $("webhookToken").value = cfg.webhookToken;
   if (cfg.studentName) $("studentName").value = cfg.studentName;
+  $("setupHint").textContent = cfg.webhookUrl
+    ? "URL je uložená lokálne v tomto prehliadači."
+    : "Bez URL sa odpovede uložia do lokálnej fronty a odošlú neskôr.";
   saveQueue(loadQueue());
 
-  TESTS.forEach((t, i) => {
-    const opt = document.createElement("option");
-    opt.value = i;
-    opt.textContent = t.title;
-    $("testSelect").appendChild(opt);
-  });
+  try {
+    await loadCatalog();
+  } catch {
+    $("setupHint").textContent = "Nepodarilo sa načítať tests/index.json.";
+  }
 
-  $("btnStart").addEventListener("click", () => {
-    localStorage.setItem(CFG_KEY, JSON.stringify({
-      webhookUrl: $("webhookUrl").value.trim(),
-      studentName: $("studentName").value.trim()
-    }));
-    currentTest = TESTS[Number($("testSelect").value)];
+  $("btnStart").addEventListener("click", async () => {
+    const { url, token, student } = getEndpointConfig();
+    saveCfg({ webhookUrl: url, webhookToken: token, studentName: student });
+
+    const testId = $("testSelect").value;
+    const res = await fetch(`tests/${encodeURIComponent(testId)}.json`);
+    currentTest = await res.json();
+
     idx = 0;
     score = 0;
     testStartMs = performance.now();
@@ -199,6 +263,7 @@ function init() {
   });
 
   $("btnSubmitAnswer").addEventListener("click", submitAnswer);
+
   $("btnNext").addEventListener("click", () => {
     idx += 1;
     if (idx < currentTest.questions.length) {
